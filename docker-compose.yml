@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:17.5
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_PASSWORD=mottu
+      - POSTGRES_USER=mottu
+      - POSTGRES_DB=mottu
